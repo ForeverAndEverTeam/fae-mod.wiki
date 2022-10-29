@@ -67,7 +67,7 @@ init 5 python:
     chatReg(
         Chat(
             persistent._chat_db,
-            label="s_topics_example",
+            label="s_topic_example",
             unlocked=True,
             prompt="Example topic",
             random=True,
