@@ -80,7 +80,7 @@ init 5 python:
 label s_topics_example:
 
     s abhfbaoa "This is an example topic."
-    s abhfbboa "I don't think this actually belongs here thought."
+    s abhfbboa "I don't think this actually belongs here though."
     s abhfbloa "Who even thought of this?"
     s abhfbaoa "They really shouldn't be allowed to contribute."
 
