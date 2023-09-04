@@ -22,8 +22,8 @@ The clothing definition file is a single `.json` file that describes a piece of 
 
 Said information **must** include:
 
-- `ref_name`: A unique name for the clothing for handling save data regarding the clothing for use in outfits, etc. You should supply a reference name that includes your name/handle, with any words separated by underscores (`_`). A reference name **cannot** use the `fae_` prefix, as this is **reserved**. **The reference name must not be changed once added to the game.**
-- `disp_name`: The name given to the clothing by Sayori, and referred to in the game by in menus, etc. 
+- `reference_name`: A unique name for the clothing for handling save data regarding the clothing for use in outfits, etc. You should supply a reference name that includes your name/handle, with any words separated by underscores (`_`). A reference name **cannot** use the `fae_` prefix, as this is **reserved**. **The reference name must not be changed once added to the game.**
+- `display_name`: The name given to the clothing by Sayori, and referred to in the game by in menus, etc. 
 - `unlocked`: Whether this clothing is locked or unlocked by default. Unless you plan to submod and unlock this clothing as part of your content, this should **always** be `true`.
 - `category`: Defines what slot Sayori wears this clothing in, and **must** be one of the following:
     - `hairstyle`: A hairstyle for Sayori, like her default.
@@ -41,8 +41,8 @@ Said information **must** include:
 
 ```json
 {
-    "ref_name": "nathan_test_headphones",
-    "disp_name": "Nathan's test headphones",
+    "reference_name": "nathan_test_headphones",
+    "display_name": "Nathan's test headphones",
     "unlocked": true,
     "category": "accessory"
 }
@@ -143,8 +143,8 @@ The following are **optional**:
 
 ```json
 {
-    "ref_name": "nathan_test_outfit",
-    "disp_name": "Nathan's example outfit",
+    "reference_name": "nathan_test_outfit",
+    "display_name": "Nathan's example outfit",
     "unlocked": true,
     "clothes": "nathan_test_shirt",
     "hairstyle": "fae_bow",
