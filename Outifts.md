@@ -92,11 +92,12 @@ mod_assets/
 You should have a folder resembling the following structure (_where / indicates a folder_):
 
 ```
-Nathan's test headphones/
-    nathan_test_headphones.json
+game/
     mod_assets/
         sayori/
             sitting/
+                jsons/
+                    nathan_test_headphones.json
                 accessory/
                     nathan_test_headphones/
                         sitting.png
