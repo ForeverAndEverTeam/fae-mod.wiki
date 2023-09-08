@@ -33,7 +33,7 @@ Said information **must** include:
     - `headgear`: An item Sayori wears on top of her head, like a beanie hat.
     - `necklace`: An item Sayori wears around her neck, like a locket.
 
-**The clothing definition must be saved with a file name the same as the `ref_name`**; for example `nathan_test_headphones.json`.
+**The clothing definition must be saved with a file name the same as the `reference_name`**; for example `nathan_test_headphones.json`.
 
 #### Example clothing definition JSON
 
@@ -58,9 +58,9 @@ Clothing assets must obey the following criteria:
 - Enough assets must exist to cover all of the poses Sayori has in the version of the game, as each pose requires a matching asset for the clothing to be loaded. For example, assets for `v1.0.0` only require a `sitting` asset, as this is the only pose that exists.
 - Each asset file must be _saved under a folder_ matching the reference name of the clothing it corresponds to, and be _named_ after the pose it corresponds to; for example `sitting/accessory/nathan_test_headphones/sitting.png` for the `sitting` pose.
 
-When creating mod assets, you should work on them in a folder outside of your JN installation.
+When creating mod assets, you should work on them in a folder outside of your F&E installation.
 
-Clothing assets should be saved under `mod_assets/sayori` in your creation folder, to be copied into the `mod_assets` folder of JN when ready to add.
+Clothing assets should be saved under `mod_assets/sayori` in your creation folder, to be copied into the `mod_assets` folder of F&E when ready to add.
 
 #### Current pose list
 - `sitting`: Sayori's default pose.
@@ -73,9 +73,9 @@ _where / indicates a folder_:
 mod_assets/
     sayori/
         sitting/
-            accessory/
+            necklace/
                 nathan_test_headphones/
-                    sitting.png
+                    headphones.png
 ```
 
 ### Walkthrough
@@ -98,9 +98,9 @@ game/
             sitting/
                 jsons/
                     nathan_test_headphones.json
-                accessory/
+                necklace/
                     nathan_test_headphones/
-                        sitting.png
+                        headphones.png
 ```
 
 You are now ready to add the custom outfit to F&E!
@@ -123,18 +123,18 @@ The outfit definition file is a single `.json` file that describes to the game a
 
 The information contained in a clothing definition **must** include the following:
 
-- `ref_name`: A unique name for the outfit for handling save data regarding the outfit. You should supply a reference name that includes your name/handle, with any words separated by underscores (`_`). A reference name **cannot** use the `fae_` prefix, as this is **reserved**. **The reference name must not be changed once added to the game.**
-- `disp_name`: The name given to the outfit by Sayori, and referred to in the game by in menus, etc. 
+- `reference_name`: A unique name for the outfit for handling save data regarding the outfit. You should supply a reference name that includes your name/handle, with any words separated by underscores (`_`). A reference name **cannot** use the `fae_` prefix, as this is **reserved**. **The reference name must not be changed once added to the game.**
+- `display_name`: The name given to the outfit by Sayori, and referred to in the game by in menus, etc. 
 - `unlocked`: Whether this outfit is locked or unlocked by default. Unless you plan to submod and unlock this clothing as part of your content, this should **always** be `true`.
-- `hairstyle`: The `ref_name` of a hairstyle for Sayori, like her twintails.
-- `clothes`: The `ref_name` of an item Sayori wears to cover her body, like a t-shirt.
+- `hairstyle`: The `reference_name` of a hairstyle for Sayori, like her twintails.
+- `clothes`: The `reference_name` of an item Sayori wears to cover her body, like a t-shirt.
 
 The following are **optional**:
 
-- `eyewear`: The `ref_name` of an item Sayori wears over her eyes, like glasses.
-- `accessory`: The `ref_name` of an item Sayori wears over her hair, like a pin, or ribbons.
-- `headgear`: The `ref_name` of an item Sayori wears on top of her head, like a beanie hat.
-- `necklace`: The `ref_name` of an item Sayori wears around her neck, like a locket.
+- `eyewear`: The `reference_name` of an item Sayori wears over her eyes, like glasses.
+- `accessory`: The `reference_name` of an item Sayori wears over her hair, like a pin, or ribbons.
+- `headgear`: The `reference_name` of an item Sayori wears on top of her head, like a beanie hat.
+- `necklace`: The `reference_name` of an item Sayori wears around her neck, like a locket.
 
 **Note that vanilla F&E wearables cannot be unlocked through custom outfits.**
 
